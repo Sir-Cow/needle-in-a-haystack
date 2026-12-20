@@ -27,13 +27,13 @@
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",
         "fabric-api": "*",
-        "minecraft": "~${minecraft_version}",
+        "minecraft": "~26.4",
         "java": ">=${java_version}"
     },
     "custom": {
         "modmenu": {
             "links": {
-                "modmenu.modrinth": "https://modrinth.com/mod/needle-in-a-hay-stack",
+                "modmenu.modrinth": "https://modrinth.com/project/dkzSIie5",
                 "modmenu.curseforge": "https://curseforge.com/minecraft/mc-mods/needle-in-a-hay-stack"
             },
             "update_checker": true
